@@ -1,1 +1,1 @@
-# https-github.com-shawna-tuli-silicon-valley-avanade-accenture-microsoft-silicon-valley-wellness-26
+# avanade-accenture-microsoft-silicon-valley-wellness-26
